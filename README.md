@@ -69,3 +69,4 @@ Multis save as a single preset file that references the ra patches, percussion k
 East West and Ra are trademarks of their respective owners. Sample content and instrument names belong to the original vendor. This page describes the Windows edition of the product only.
 
 <!-- m:a7a1410959 -->
+
